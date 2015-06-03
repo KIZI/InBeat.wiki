@@ -1,1 +1,2 @@
-Welcome to the InBeat wiki!
+# InBeat
+* [Tutorial](tutorial)
