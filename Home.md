@@ -1,2 +1,1 @@
-# InBeat
 * [Tutorial](tutorial)
